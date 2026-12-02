@@ -13,3 +13,4 @@ The **Student Management System** is a software engineering project designed to 
 ## Repository Structure
 * `README.md` — Project overview and documentation.
 * Additional project files (Requirements, Scrum documentation, and source code) will be added throughout the development phases.
+* Note: This section was added in `new-update` to demonstrate the GitHub Pull Request workflow.
